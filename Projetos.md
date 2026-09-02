@@ -1,3 +1,2 @@
-[MuleSoft to Spring Integration Migration/Checklist de Onboarding](url)
-
-[Shopify](url)
+[MuleSoft to Spring Integration Migration/Checklist de Onboarding](MuleSoft to Spring Integration Migration/Checklist de Onboarding)
+[Shopify](Shopify)
