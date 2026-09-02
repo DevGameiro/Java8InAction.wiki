@@ -1,0 +1,1 @@
+Testes API Shopify - Boomi.
