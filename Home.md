@@ -1,1 +1,1 @@
-Welcome to the Java8InAction wiki!
+Nova página de testes wiki!
