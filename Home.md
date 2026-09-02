@@ -1,1 +1,1 @@
-Welcome to the Java8InAction wiki!
+Welcome to the ITS wiki!
