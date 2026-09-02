@@ -1,0 +1,36 @@
+''Baseado na seção "What You Have to Get From the Team" do Capability Handbook v1.0. Estes itens são intencionalmente não documentados em detalhe — mudam com frequência ou são concedidos por pessoa. Peça ao time, não tente adivinhar.''
+
+== Prioridade Dia 1 (bloqueiam tudo o resto) ==
+{| class="wikitable"
+|-
+! O que pedir !! Por que não está documentado aqui !! Onde é usado
+|-
+| Conta de acesso remoto + 2FA || Concedido por pessoa, do lado do cliente || Ambiente de trabalho inteiro
+|-
+| Bundle de certificados internos || Distribuído pelo time, não publicado || Sem ele, toda chamada HTTPS interna falha
+|-
+| Conta na plataforma interna, com acesso aos grupos corretos || Concedido por pessoa; viabiliza o fork e o repositório de config || Todo o bootstrap do projeto
+|}
+
+== Prioridade seguinte ==
+{| class="wikitable"
+|-
+! O que pedir !! Por que não está documentado aqui !! Onde é usado
+|-
+| Acesso à pasta compartilhada de documentação de migração || Permissão por pessoa; o link expira || Especificação e diagramas do serviço
+|-
+| Qual serviço migrar || Muda de local; normalmente atribuído pelo time || Escolha do serviço a migrar
+|-
+| Acesso ao quadro kanban de acompanhamento || Acesso por pessoa; o quadro muda || Sinalização de conclusão do trabalho
+|-
+| Ferramenta de IA instalada, com licença ativa || Licenciamento gerenciado por pessoa || Toda a etapa de execução técnica
+|-
+| Cópias atualizadas dos guias/skills operacionais || Têm versionamento próprio || Execução técnica
+|-
+| Quem revisa o MR e quem promove para produção || Acordo específico do projeto — já mudou uma vez || Handover e etapa de deploy
+|}
+
+== Regra geral ==
+Nenhum destes pontos é uma omissão — é proposital. Documentar aqui algo que muda por pessoa ou por período tornaria o documento '''errado''', não útil. A regra prática: '''pergunte ao time em vez de assumir.'''
+
+[[Category:Documentação Técnica]]
